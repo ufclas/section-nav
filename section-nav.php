@@ -3,7 +3,7 @@
  * Plugin Name:       Section Nav
  * Requires at least: 5.8
  * Requires PHP:      7.0
- * Version:           0.1.1
+ * Version:           0.1.2
  * Author:            The WordPress Contributors
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
@@ -37,7 +37,7 @@ function create_block_section_nav_render_callback( $attr ) {
         		'walker' => new BS_Page_Walker(),
 				'echo' => false,
 			) );
-			$output = '<nav class="section-navigation"><div class="section-navigation-inner"><div class="section-menu"><a class="section-navigation-back" tabindex="0" href="#" style="display:none;"><img src="/wp-content/plugins/section-nav/includes/section-nav-back.svg" /> Back</a><ul class="" id="section-nav-ul"><li class="current-page"><a class="menu-parent-link" href="'.$topLink.'">'.$topTitle.'<span class="caret"></span></a></li>'. $ipm_menu_return  .'</ul></div><a class="section-menu-btn section-navigation-toggler" href="#" type="button" aria-controls="sectionNavigation" tabindex="0"><span class="open-btn">Menu</span><span class="close-btn" style="display:none;">Close</span></a></div></nav>';
+			$output = '<nav class="section-navigation"><div class="section-navigation-inner"><div class="section-menu"><a class="section-navigation-back" tabindex="0" href="#" style="display:none;" role="button" aria-controls="section-nav-ul"><img src="/wp-content/plugins/section-nav/includes/section-nav-back.svg" /> Back</a><ul class="" id="section-nav-ul"><li class="current-page"><a class="menu-parent-link" href="'.$topLink.'">'.$topTitle.'<span class="caret"></span></a></li>'. $ipm_menu_return  .'</ul></div><a class="section-menu-btn section-navigation-toggler" href="#" role="button" aria-controls="section-nav-ul" aria-expanded="false" aria-haspopup="menu" tabindex="0"><span class="open-btn">Menu</span><span class="close-btn" style="display:none;">Close</span></a></div></nav>';
 			return $output;
 
 
